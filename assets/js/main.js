@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
   $$('[data-cfg]').forEach(el => {
     const k = el.dataset.cfg;
     if (k === 'phone') { el.textContent = CONFIG.phoneDisplay; if (el.tagName === 'A') el.href = 'tel:+' + CONFIG.whatsapp; }
+    if (k === 'phone-btn') el.href = 'tel:+' + CONFIG.whatsapp;
     if (k === 'email') { el.textContent = CONFIG.email; if (el.tagName === 'A') el.href = 'mailto:' + CONFIG.email; }
     if (k === 'address') el.textContent = CONFIG.address;
     if (k === 'website') el.textContent = CONFIG.website;
@@ -35,9 +36,10 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-  const drawer = $('#drawer');
+  const drawer = $('#drawer-wrap');
   $('#burger')?.addEventListener('click', () => drawer.classList.add('open'));
   $$('[data-close]').forEach(b => b.addEventListener('click', () => drawer.classList.remove('open')));
+  addEventListener('keydown', e => { if (e.key === 'Escape') drawer.classList.remove('open'); });
 
   // reveal
   const io = new IntersectionObserver(es => es.forEach(e => {
@@ -63,8 +65,6 @@ document.addEventListener('DOMContentLoaded', () => {
       });
       c.addEventListener('mouseleave', () => { c.style.setProperty('--ry', '0deg'); c.style.setProperty('--rx', '0deg'); });
     });
-    const cur = $('#cursor');
-    if (cur) addEventListener('mousemove', e => { cur.style.opacity = 1; cur.style.left = e.clientX + 'px'; cur.style.top = e.clientY + 'px'; });
     // parallax blobs
     addEventListener('mousemove', e => {
       const x = (e.clientX / innerWidth - .5), y = (e.clientY / innerHeight - .5);
@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // FAQ
   $$('.faq button').forEach(b => b.addEventListener('click', () => {
     const f = b.closest('.faq'), was = f.classList.contains('open');
-    $$('.faq').forEach(x => x.classList.remove('open')); if (!was) f.classList.add('open');
+    $$('.faq').forEach(x => { x.classList.remove('open'); x.querySelector('button').setAttribute('aria-expanded', 'false'); }); if (!was) { f.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
   }));
 
   // Hero slider
@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
       safe(() => { const l = JSON.parse(localStorage.getItem('sa_news') || '[]'); l.push({ email, at: new Date().toISOString() }); localStorage.setItem('sa_news', JSON.stringify(l)); });
     }
     msg.textContent = ok ? '✓ Thank you! You are subscribed to SRISHTIARYA updates.' : 'Something went wrong. Please try again or WhatsApp us.';
-    msg.className = 'nl-msg mt-3 text-sm ' + (ok ? 'text-gold-2' : 'text-red-300');
+    msg.className = 'nl-msg mt-3 text-sm font-semibold ' + (ok ? 'text-emerald-700' : 'text-red-600');
     if (ok) f.reset();
   }));
 });

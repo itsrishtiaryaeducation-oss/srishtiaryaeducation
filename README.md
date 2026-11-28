@@ -1,19 +1,23 @@
-# SRISHTIARYA Education — Website
+# SRISHTIARYA Education — Website (light education theme)
 
-Open `index.html` in a browser (needs internet once for Tailwind CSS + Google Fonts CDN).
+Open `index.html` in a browser. Tailwind CSS is pre-compiled (`assets/css/site.css`) — no CDN needed. Only Google Fonts load online.
 
-## Things to edit (all in `assets/js/main.js`, top `CONFIG` block)
-- `whatsapp`  – WhatsApp number with country code, no "+" (e.g. 919876543210)
-- `phoneDisplay`, `email`, `address`, `website`
-- `newsletterEndpoint` – optional Formspree / Google Apps Script URL to collect newsletter emails
+## 1. Edit your details  → `assets/js/main.js` (top `CONFIG` block)
+- `whatsapp` (country code, no +), `phoneDisplay`, `email`, `address`, `website`
+- `newsletterEndpoint` (optional Formspree / Apps Script URL to collect subscriber emails)
 
-## Pages
-index · about · services · programs · how-we-work · partners · news · contact
+## 2. SEO — set your real domain
+Domain is currently `https://www.srishtiarya.com`. If different, search & replace it in:
+all `*.html` (canonical / og / JSON-LD), `sitemap.xml`, `robots.txt`.
+Submit `sitemap.xml` in Google Search Console. Add phone/address to the JSON-LD in each page once final.
 
-## Images
-Illustrations are original SVGs in `assets/img/` (hero-1..4, trainer, assessment, consult, network, team, process, contact).
-Replace any with your real photos (keep same file name & change extension in the HTML if using .jpg).
-Logo: `assets/img/logo.jpg`
+## 3. Photos
+- Directors: replace `assets/img/director-ajay.svg` and `director-anand.svg` with real photos (portrait 4:5, e.g. .jpg — update the file name in the HTML).
+- Other illustrations are in `assets/img/*.svg`; swap with real photos any time.
+- Social preview image: `assets/img/og-image.jpg` (1200×630).
+
+## 4. Pages
+index · about · services · programs · how-we-work · partners · news · contact · 404
 
 ## Hosting
-Static site — upload the whole folder to any host (Netlify, Vercel, cPanel, GitHub Pages).
+Static — upload the whole folder to Netlify, Vercel, cPanel or GitHub Pages.
