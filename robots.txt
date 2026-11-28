@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://www.srishtiarya.com/sitemap.xml
+Sitemap: https://www.srishtiaryaeducation.com/sitemap.xml

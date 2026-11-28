@@ -7,12 +7,12 @@ Open `index.html` in a browser. Tailwind CSS is pre-compiled (`assets/css/site.c
 - `newsletterEndpoint` (optional Formspree / Apps Script URL to collect subscriber emails)
 
 ## 2. SEO — set your real domain
-Domain is currently `https://www.srishtiarya.com`. If different, search & replace it in:
+Domain is currently `https://www.srishtiaryaeducation.com`. If different, search & replace it in:
 all `*.html` (canonical / og / JSON-LD), `sitemap.xml`, `robots.txt`.
 Submit `sitemap.xml` in Google Search Console. Add phone/address to the JSON-LD in each page once final.
 
 ## 3. Photos
-- Directors: replace `assets/img/director-ajay.svg` and `director-anand.svg` with real photos (portrait 4:5, e.g. .jpg — update the file name in the HTML).
+- Directors: replace `assets/img/ajay.png` and `director-anand.svg` with real photos (portrait 4:5, e.g. .jpg — update the file name in the HTML).
 - Other illustrations are in `assets/img/*.svg`; swap with real photos any time.
 - Social preview image: `assets/img/og-image.jpg` (1200×630).
 

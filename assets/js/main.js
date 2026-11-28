@@ -4,7 +4,7 @@ const CONFIG = {
   phoneDisplay: '+91 99999 99999',
   email: 'info@srishtiarya.com',
   address: 'Corporate Office address — to be added',
-  website: 'www.srishtiarya.com',
+  website: 'www.srishtiaryaeducation.com',
   newsletterEndpoint: ''             // optional: Formspree / Google Apps Script / your API URL (POST JSON)
 };
 /* ================================================================ */
@@ -143,3 +143,42 @@ document.addEventListener('DOMContentLoaded', () => {
     if (ok) f.reset();
   }));
 });
+
+
+
+
+// No inspect website code, please
+
+
+/* Website Basic Protection */
+
+// (function () {
+//     "use strict";
+
+//     // Disable right click
+//     document.addEventListener("contextmenu", function (e) {
+//         e.preventDefault();
+//     });
+
+//     // Disable text selection (optional)
+//     document.addEventListener("selectstart", function (e) {
+//         e.preventDefault();
+//     });
+
+//     // Disable common inspect shortcuts
+//     document.addEventListener("keydown", function (e) {
+//         const key = e.key.toUpperCase();
+
+//         if (
+//             e.key === "F12" ||
+//             (e.ctrlKey && e.shiftKey &&
+//                 ["I", "J", "C"].includes(key)) ||
+//             (e.ctrlKey && key === "U") ||
+//             (e.ctrlKey && key === "S")
+//         ) {
+//             e.preventDefault();
+//             e.stopPropagation();
+//         }
+//     }, true);
+
+// })();
