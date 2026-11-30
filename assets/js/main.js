@@ -1,9 +1,9 @@
 /* ============ SITE CONFIG — edit these values only ============ */
 const CONFIG = {
   whatsapp: '919999999999',          // WhatsApp number with country code, no + or spaces
-  phoneDisplay: '+91 99999 99999',
-  email: 'info@srishtiarya.com',
-  address: 'Corporate Office address — to be added',
+  phoneDisplay: '+91 9473471995',
+  email: 'aryasrishtieducationpvtltd@gmail.com',
+  address: 'Corporate Office address —  Ramnath Prasad, Bagha, ward no-24, PO Suhird Nagar, Begusarai Bihar-851218',
   website: 'www.srishtiaryaeducation.com',
   newsletterEndpoint: ''             // optional: Formspree / Google Apps Script / your API URL (POST JSON)
 };
