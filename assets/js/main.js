@@ -152,33 +152,33 @@ document.addEventListener('DOMContentLoaded', () => {
 
 /* Website Basic Protection */
 
-// (function () {
-//     "use strict";
+(function () {
+    "use strict";
 
-//     // Disable right click
-//     document.addEventListener("contextmenu", function (e) {
-//         e.preventDefault();
-//     });
+    // Disable right click
+    document.addEventListener("contextmenu", function (e) {
+        e.preventDefault();
+    });
 
-//     // Disable text selection (optional)
-//     document.addEventListener("selectstart", function (e) {
-//         e.preventDefault();
-//     });
+    // Disable text selection (optional)
+    document.addEventListener("selectstart", function (e) {
+        e.preventDefault();
+    });
 
-//     // Disable common inspect shortcuts
-//     document.addEventListener("keydown", function (e) {
-//         const key = e.key.toUpperCase();
+    // Disable common inspect shortcuts
+    document.addEventListener("keydown", function (e) {
+        const key = e.key.toUpperCase();
 
-//         if (
-//             e.key === "F12" ||
-//             (e.ctrlKey && e.shiftKey &&
-//                 ["I", "J", "C"].includes(key)) ||
-//             (e.ctrlKey && key === "U") ||
-//             (e.ctrlKey && key === "S")
-//         ) {
-//             e.preventDefault();
-//             e.stopPropagation();
-//         }
-//     }, true);
+        if (
+            e.key === "F12" ||
+            (e.ctrlKey && e.shiftKey &&
+                ["I", "J", "C"].includes(key)) ||
+            (e.ctrlKey && key === "U") ||
+            (e.ctrlKey && key === "S")
+        ) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+    }, true);
 
-// })();
+})();
